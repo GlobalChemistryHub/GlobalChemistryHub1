@@ -1,1 +1,241 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Global Chemistry Hub - Free chemistry notes, practicals, experiments and educational resources for students worldwide.">
+<title>Global Chemistry Hub | Learn Chemistry</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#f5f8fc;color:#182638;line-height:1.6}
+header{background:#071d35;color:white;padding:16px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.logo{font-size:22px;font-weight:bold;color:#39d6b0}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:14px}
+nav a:hover{color:#39d6b0}
+.hero{background:linear-gradient(125deg,#071d35,#075b70);color:white;text-align:center;padding:85px 20px}
+.hero h1{font-size:clamp(32px,6vw,54px);margin-bottom:15px}
+.hero h1 span{color:#42e0b5}
+.hero p{max-width:650px;margin:auto;color:#d8e9f1;font-size:17px}
+.btn{display:inline-block;margin:25px 7px 0;padding:13px 24px;border-radius:7px;background:#31c9a5;color:#062c37;text-decoration:none;font-weight:bold}
+.btn.secondary{background:transparent;color:white;border:1px solid white}
+.container{max-width:1150px;margin:auto;padding:55px 20px}
+.heading{text-align:center;margin-bottom:30px}
+.heading h2{font-size:30px;color:#092d49}
+.heading p{color:#687b8c;margin-top:8px}
+.search{max-width:600px;margin:25px auto}
+.search input{width:100%;padding:15px;border:1px solid #ccd7e2;border-radius:8px;font-size:16px;outline:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:white;padding:25px;border-radius:12px;border:1px solid #e1e9f0;box-shadow:0 5px 18px #102b4610;transition:.2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 10px 25px #102b4620}
+.card .emoji{font-size:35px}
+.card h3{color:#0a3853;margin:12px 0 7px}
+.card p{font-size:14px;color:#647789}
+.card a{display:inline-block;margin-top:15px;color:#078c79;font-weight:bold;text-decoration:none}
+.section-dark{background:#eaf2f8}
+.resource{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.tag{background:#e0f7f1;color:#087b65;padding:5px 10px;border-radius:20px;font-size:12px}
+.resource h3{font-size:17px}
+.resource p{font-size:13px;color:#718092}
+.resource a{color:#078c79;font-weight:bold;text-decoration:none}
+.about{max-width:800px;margin:auto;text-align:center}
+footer{background:#071d35;color:#d6e3ed;text-align:center;padding:35px 15px}
+footer strong{color:#39d6b0}
+footer a{color:#39d6b0;text-decoration:none}
+.empty{text-align:center;color:#718092;padding:25px;display:none}
+@media(max-width:600px){
+header{justify-content:center}
+nav{justify-content:center;gap:13px}
+.hero{padding:65px 16px}
+.container{padding:42px 16px}
+.heading h2{font-size:25px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">⚗ Global Chemistry Hub</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#courses">Courses</a>
+<a href="#practicals">Practicals</a>
+<a href="#library">Library</a>
+<a href="#about">About</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<h1>Explore the World of <span>Chemistry</span></h1>
+<p>Your learning destination for chemistry notes, laboratory practicals, experiments, scientific concepts and educational resources.</p>
+<a class="btn" href="#courses">Explore Courses</a>
+<a class="btn secondary" href="#library">Explore Library</a>
+</section>
+
+<section class="container" id="courses">
+<div class="heading">
+<h2>Explore Our Learning Programs</h2>
+<p>Choose your academic level and start learning chemistry.</p>
+</div>
+
+<div class="search">
+<input type="search" id="courseSearch" placeholder="Search your class or course...">
+</div>
+
+<div class="grid" id="courseGrid">
+
+<div class="card">
+<div class="emoji">📘</div>
+<h3>Class 9 Chemistry</h3>
+<p>Basic concepts, chapters, notes and laboratory fundamentals.</p>
+<a href="#library">Explore Resources →</a>
+</div>
+
+<div class="card">
+<div class="emoji">📗</div>
+<h3>Class 10 Chemistry</h3>
+<p>Chemical reactions, acids, bases, salts and study materials.</p>
+<a href="#library">Explore Resources →</a>
+</div>
+
+<div class="card">
+<div class="emoji">🧪</div>
+<h3>1st Year Chemistry</h3>
+<p>Fundamental chemistry, theory, numerical problems and practicals.</p>
+<a href="#library">Explore Resources →</a>
+</div>
+
+<div class="card">
+<div class="emoji">🔬</div>
+<h3>2nd Year Chemistry</h3>
+<p>Organic, inorganic and physical chemistry learning resources.</p>
+<a href="#library">Explore Resources →</a>
+</div>
+
+<div class="card">
+<div class="emoji">🎓</div>
+<h3>BS Chemistry</h3>
+<p>University-level chemistry, spectroscopy and advanced concepts.</p>
+<a href="#library">Explore Resources →</a>
+</div>
+
+<div class="card">
+<div class="emoji">🏛️</div>
+<h3>MSc Chemistry</h3>
+<p>Advanced topics, research concepts and specialized chemistry.</p>
+<a href="#library">Explore Resources →</a>
+</div>
+
+</div>
+<p class="empty" id="noResults">No matching courses found.</p>
+</section>
+
+<section class="section-dark" id="practicals">
+<div class="container">
+<div class="heading">
+<h2>Chemistry Practical Laboratory</h2>
+<p>Learn laboratory techniques and understand experiments step by step.</p>
+</div>
+
+<div class="grid">
+<div class="card">
+<div class="emoji">⚗️</div>
+<h3>Laboratory Experiments</h3>
+<p>Experiment introductions, apparatus, procedures and observations.</p>
+<a href="#library">View Resources →</a>
+</div>
+<div class="card">
+<div class="emoji">🧫</div>
+<h3>Chemical Tests</h3>
+<p>Qualitative analysis and identification of chemical substances.</p>
+<a href="#library">View Resources →</a>
+</div>
+<div class="card">
+<div class="emoji">📊</div>
+<h3>Practical Calculations</h3>
+<p>Molarity, normality, titration and laboratory calculations.</p>
+<a href="#library">View Resources →</a>
+</div>
+</div>
+</div>
+</section>
+
+<section class="container" id="library">
+<div class="heading">
+<h2>Educational Resource Library</h2>
+<p>Notes, practical images, diagrams and downloadable study materials.</p>
+</div>
+
+<div class="grid">
+<div class="card">
+<div class="emoji">📄</div>
+<h3>Chemistry Notes</h3>
+<p>Organized chapter-wise notes for different academic levels.</p>
+<span class="tag">Coming Soon</span>
+</div>
+<div class="card">
+<div class="emoji">📥</div>
+<h3>PDF Downloads</h3>
+<p>Downloadable chemistry notes and practical manuals.</p>
+<span class="tag">Coming Soon</span>
+</div>
+<div class="card">
+<div class="emoji">🖼️</div>
+<h3>Practical Images</h3>
+<p>Laboratory apparatus, experiment diagrams and illustrations.</p>
+<span class="tag">Coming Soon</span>
+</div>
+<div class="card">
+<div class="emoji">📚</div>
+<h3>Study Guides</h3>
+<p>Revision materials, important questions and learning guides.</p>
+<span class="tag">Coming Soon</span>
+</div>
+</div>
+</section>
+
+<section class="section-dark" id="about">
+<div class="container">
+<div class="about">
+<div class="heading">
+<h2>About Global Chemistry Hub</h2>
+</div>
+<p>Global Chemistry Hub is an educational platform dedicated to making chemistry easier to understand. Our goal is to provide students with accessible learning resources, chemistry notes, laboratory practicals, scientific diagrams and educational materials.</p>
+<p style="margin-top:15px">Learn Chemistry. Explore Science. Discover Knowledge.</p>
+</div>
+</div>
+</section>
+
+<footer>
+<strong>⚗ Global Chemistry Hub</strong>
+<p>Making Chemistry Easier for Everyone.</p>
+<p style="margin-top:10px">© 2026 Global Chemistry Hub. All Rights Reserved.</p>
+<p><a href="#home">Back to Top ↑</a></p>
+</footer>
+
+<script>
+const search = document.getElementById("courseSearch");
+const cards = document.querySelectorAll("#courseGrid .card");
+const empty = document.getElementById("noResults");
+
+search.addEventListener("input", function(){
+ let query = this.value.toLowerCase();
+ let visible = 0;
+
+ cards.forEach(card => {
+  const match = card.innerText.toLowerCase().includes(query);
+  card.style.display = match ? "" : "none";
+  if(match) visible++;
+ });
+
+ empty.style.display = visible ? "none" : "block";
+});
+</script>
+
+</body>
+</html>
+
